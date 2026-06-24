@@ -1,0 +1,18 @@
+# Media files (large binary assets)
+KSD_Media/
+KSD_Media_Test/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.apk
+
+# Python virtual environment & cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.vscode/
+.idea/
